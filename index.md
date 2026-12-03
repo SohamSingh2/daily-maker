@@ -2,6 +2,7 @@
 
 Small generated ideas, one day at a time.
 
+- [2026-12-03](daily/2026-12-03.md)
 - [2026-12-02](daily/2026-12-02.md)
 - [2026-11-30](daily/2026-11-30.md)
 - [2026-11-29](daily/2026-11-29.md)
@@ -150,4 +151,4 @@ Small generated ideas, one day at a time.
 - [2026-07-09](daily/2026-07-09.md)
 - [2026-07-08](daily/2026-07-08.md)
 
-Last generated: 2026-12-02
+Last generated: 2026-12-03
